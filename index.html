@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รายงานโครงงาน: ระบบตรวจจับควันอัจฉริยะ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        /* เอฟเฟกต์เมาส์ชี้แล้วกล่องกระดาษเด้งขึ้น */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 50px 60px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+        /* ส่วนหน้าปก */
+        .cover-page {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 40px;
+            border-bottom: 3px solid #1a5276;
+        }
+        .cover-page h1 {
+            color: #1a5276;
+            margin-bottom: 10px;
+            line-height: 1.4;
+            font-size: 32px;
+        }
+        .cover-page h2 {
+            font-size: 20px;
+            color: #555;
+            border: none;
+            margin-top: 0;
+            margin-bottom: 30px;
+        }
+        .members-box {
+            text-align: left;
+            display: inline-block;
+            background: #f8f9f9;
+            padding: 25px 50px;
+            border-radius: 8px;
+            border: 1px solid #e5e8e8;
+            font-size: 18px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .advisor-box {
+            margin-top: 25px;
+            font-size: 18px;
+        }
+        /* ส่วนเนื้อหา */
+        h2 {
+            color: #2980b9;
+            border-bottom: 2px dashed #d5d8dc;
+            padding-bottom: 10px;
+            margin-top: 40px;
+            font-size: 24px;
+        }
+        p {
+            font-size: 17px;
+            text-align: justify;
+            text-indent: 40px;
+            margin-bottom: 15px;
+        }
+        ul {
+            font-size: 17px;
+            margin-bottom: 20px;
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        /* กล่องสำหรับใส่รูปภาพ */
+        .image-box {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #f8f9f9;
+            border: 2px dashed #bdc3c7;
+            border-radius: 8px;
+            color: #7f8c8d;
+            transition: all 0.3s ease;
+        }
+        .image-box:hover {
+            background-color: #eaeded;
+            border-color: #95a5a6;
+            transform: scale(1.02);
+        }
+        .image-box img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        /* กล่องโชว์โค้ดสีดำแบบแฮกเกอร์ */
+        .code-box {
+            background-color: #282c34;
+            color: #abb2bf;
+            font-family: 'Courier New', Courier, monospace;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #61afef;
+            overflow-x: auto;
+            margin: 25px 0;
+            font-size: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .code-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+        .code-comment { color: #5c6370; font-style: italic; }
+        .code-keyword { color: #c678dd; }
+        .code-variable { color: #e06c75; }
+        .code-number { color: #d19a66; }
+        .code-function { color: #61afef; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <div class="cover-page">
+        <h1>🔥 รายงานโครงงาน<br>ระบบตรวจจับควันอัจฉริยะ (Smart Smoke Detector)</h1>
+        <h2>รายวิชา: [ไมโครคอนโทรลเลอร์ของสรรพสิ่ง]</h2>
+        
+        <div class="members-box">
+            <b>จัดทำโดย:</b><br><br>
+            1. [นาย สุกฤต สุขยอด] รหัสนักศึกษา [167404130072]<br>
+            2. [นาย เจษฎากร สายป่าน] รหัสนักศึกษา [167404130095]<br>
+        </div>
+        
+        <div class="advisor-box">
+            <b>เสนอ:</b><br>
+            อาจารย์ [พิทักษ์ สถิตวรรธนะ]
+        </div>
+    </div>
+
+    <section>
+        <h2>💡 บทที่ 1 ความเป็นมาของแนวคิด</h2>
+        <p>ปัญหาไฟไหม้เป็นเรื่องใกล้ตัวที่สร้างความเสียหายได้มาก กลุ่มของพวกเราจึงสนใจทำเครื่องตรวจจับควัน แต่ปัญหาที่เจอบ่อยในโครงงานทั่วไปที่ใช้เซนเซอร์วัดก๊าซตระกูล MQ คือมันมักจะแจ้งเตือนผิดพลาด (False Alarm) บ่อยมาก สาเหตุเพราะค่าแอนะล็อกที่อ่านได้จากเซนเซอร์ค่อนข้างแกว่ง หรือบางทีมีควันทำอาหารเพียงเล็กน้อยระบบก็ร้องเตือนแล้ว ทำให้ผู้ใช้งานเกิดความรำคาญ</p>
+        <p>จากปัญหานี้ พวกเราจึงมีแนวคิดที่จะพัฒนาระบบตรวจจับควันอัจฉริยะ โดยไม่ได้แค่อ่านค่าจากเซนเซอร์แล้วสั่งลำโพงให้ดังตรงๆ แต่เรานำการเขียนโปรแกรมมาช่วยกรองสัญญาณ (Filter) ถึง 2 ชั้น คือหาค่ามัธยฐาน (Median) เพื่อตัดค่าที่กระชากผิดปกติทิ้ง และใช้สมการ Exponential Moving Average (EMA) มาช่วยปรับให้ค่าความหนาแน่นควันนิ่งขึ้น นอกจากนี้ยังเขียนโค้ดแบบไม่ใช้คำสั่ง delay() เพื่อให้เครื่องสามารถจับควันได้ตลอดเวลาโดยไม่มีจังหวะค้าง</p>
+    </section>
+
+    <section>
+        <h2>⚙️ บทที่ 2 การออกแบบระบบ</h2>
+        <p>การออกแบบระบบของโครงงานนี้แบ่งออกเป็น 2 ส่วนหลัก ได้แก่ ด้านฮาร์ดแวร์และด้านซอฟต์แวร์</p>
+        
+        <p><b>1. ด้านฮาร์ดแวร์</b><br>
+        เราใช้ไมโครคอนโทรลเลอร์เป็นตัวควบคุมหลัก ต่อเข้ากับเซนเซอร์ตรวจจับควันเพื่ออ่านค่า และมีหน้าจอ LCD แบบ I2C ไว้แสดงผล ส่วนระบบแจ้งเตือนจะใช้ Buzzer เพื่อส่งเสียง มีไฟ LED สีแดง-เขียว เพื่อบอกสถานะการทำงาน และติดตั้งปุ่มกดไว้ 1 ปุ่มเพื่อสั่งการทำงานของระบบ</p>
+        
+        <div class="image-box">
+            [ นำไฟล์รูปภาพวงจรมาใส่ในโฟลเดอร์เดียวกัน แล้วแก้ไขโค้ดตรงนี้ให้เป็น &lt;img src="ชื่อไฟล์รูป.jpg"&gt; ]
+        </div>
+        
+        <p><b>2. ด้านซอฟต์แวร์</b><br>
+        เราเขียนโค้ดเพื่อแก้ปัญหาค่าเซนเซอร์แกว่ง โดยนำค่าที่อ่านได้มาผ่านสมการ Exponential Moving Average (EMA) ซึ่งในโค้ดเราตั้งค่าน้ำหนักไว้ที่ 10% หมายความว่าระบบจะอิงค่าเฉลี่ยเดิม 90% และเชื่อค่าใหม่แค่ 10% ทำให้ตัวเลขที่ออกมานิ่งและไม่แกว่งตามสัญญาณรบกวนสั้นๆ ดังซอร์สโค้ดด้านล่างนี้:</p>
+        
+        <div class="code-box">
+<span class="code-comment">// โค้ดส่วนการทำกรองสัญญาณ Exponential Moving Average (EMA)</span><br>
+<span class="code-keyword">int</span> <span class="code-variable">rawValue</span> = <span class="code-function">analogRead</span>(MQ2_PIN);<br>
+<span class="code-variable">smoothedPPM</span> = (<span class="code-variable">smoothedPPM</span> * <span class="code-number">0.90</span>) + (<span class="code-variable">rawValue</span> * <span class="code-number">0.10</span>);
+        </div>
+
+        <p>นอกจากนี้เรายังเขียนโปรแกรมป้องกันปัญหาเสียงเตือนดังติดๆ ดับๆ (Hysteresis) โดยตั้งค่าให้ระบบเริ่มเตือนเมื่อควันเกิน 500 แต่จะหยุดเตือนก็ต่อเมื่อควันลดลงต่ำกว่า 400 เพื่อป้องกันความสับสนเวลาปริมาณควันแกว่งอยู่ตรงเกณฑ์พอดี</p>
+    </section>
+
+    <section>
+        <h2>🚀 บทที่ 3 การใช้งานโครงงาน</h2>
+        <p>การใช้งานระบบถูกออกแบบมาให้ควบคุมได้จบในปุ่มเดียว โดยมีขั้นตอนและสถานะการทำงานดังนี้</p>
+        
+        <ul>
+            <li><b>ตอนเปิดเครื่อง:</b> เมื่อจ่ายไฟเข้าบอร์ด หน้าจอจะแสดงข้อความ Calibrating เพื่ออ่านค่าสภาพแวดล้อม ณ ขณะนั้นมาเป็นค่าเริ่มต้น เมื่อเสร็จเรียบร้อยหน้าจอจะขึ้นคำว่า "Done! Active." และไฟ LED สีเขียวจะกระพริบเพื่อแสดงว่าระบบพร้อมทำงาน</li>
+            <li><b>การทำงานปกติและตอนเตือนภัย:</b> หน้าจอจะแสดงค่าปริมาณควันตลอดเวลา หากควันมีปริมาณเกินเกณฑ์ 500 ที่ตั้งไว้ ระบบจะเข้าสู่โหมดเตือนภัย หน้าจอจะขึ้นข้อความแจ้งเตือน ไฟสีแดงจะสว่างค้าง และ Buzzer จะส่งเสียงดังต่อเนื่อง</li>
+            <li><b>การใช้ปุ่มกด (มี 3 รูปแบบ):</b>
+                <br>1. <b>กดสั้นๆ ตอนปกติ:</b> ระบบจะทำการทดสอบตัวเอง (Self-Test) เพื่อเช็คว่าลำโพงและหน้าจอยังทำงานได้ปกติ
+                <br>2. <b>กดสั้นๆ ตอนสัญญาณเตือนดัง:</b> เป็นการเข้าสู่โหมด Mute เพื่อปิดเสียงชั่วคราว 1 นาที (สำหรับกรณีควันทำอาหาร) แต่ไฟสีแดงจะยังคงเตือนอยู่
+                <br>3. <b>กดค้าง 3 วินาที:</b> สั่งให้ระบบรีเซ็ตตัวเองและ Calibrate ค่าควันในอากาศใหม่ทั้งหมด
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>🎯 บทที่ 4 สรุปผลและข้อเสนอแนะ</h2>
+        <p><b>สรุปผลการดำเนินงาน:</b><br>
+        โครงงานระบบตรวจจับควันอัจฉริยะสามารถทำงานได้บรรลุตามเป้าหมายที่ตั้งไว้ การนำการประมวลผลสัญญาณทางคณิตศาสตร์ (EMA และ Median Filter) มาใช้งานร่วมกับฮาร์ดแวร์ สามารถแก้ปัญหาการแจ้งเตือนผิดพลาด (False Alarm) จากความผันผวนของเซนเซอร์ MQ ได้อย่างมีประสิทธิภาพ นอกจากนี้ การออกแบบซอฟต์แวร์แบบ Non-blocking ยังช่วยให้ระบบทำงานได้อย่างเสถียรและตอบสนองต่อผู้ใช้งานได้แบบเรียลไทม์</p>
+        
+        <p><b>ข้อเสนอแนะสำหรับการพัฒนาต่อยอด:</b><br>
+        ในอนาคตสามารถนำโครงงานนี้ไปต่อยอดให้เป็นอุปกรณ์ IoT (Internet of Things) ได้ โดยการเปลี่ยนไปใช้บอร์ดไมโครคอนโทรลเลอร์ที่มี Wi-Fi (เช่น ESP32) เพื่อให้ระบบสามารถส่งข้อความแจ้งเตือนเหตุเพลิงไหม้เข้าสู่แอปพลิเคชัน LINE ในสมาร์ทโฟน ซึ่งจะช่วยเพิ่มความปลอดภัยในกรณีที่ไม่มีคนอยู่ในพื้นที่เกิดเหตุ</p>
+    </section>
+
+</div>
+
+</body>
+</html>
